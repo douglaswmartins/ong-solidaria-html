@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ONG Solidária - Cadastro</title>
+    <meta
+      name="description"
+      content="Cadastre-se na ONG Solidária para se tornar voluntário ou fazer doações."
+    />
+    <meta
+      name="keywords"
+      content="cadastro, voluntário, doações, ONG Solidária"
+    />
+    <meta name="author" content="ONG Solidária" />
+  </head>
+  <body>
+    <header>
+      <h1>ONG Solidária - Cadastro</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="cadastro">
+        <h2>Cadastre-se</h2>
+        <p>
+          Junte-se à nossa comunidade! Preencha o formulário abaixo para se
+          cadastrar como voluntário ou doador.
+        </p>
+
+        <form action="#" method="post" novalidate>
+          <fieldset>
+            <legend>Informações Pessoais</legend>
+
+            <label for="nome">Nome Completo:</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              required
+              pattern="[A-Za-zÀ-ÿ\s]+"
+              title="Apenas letras e espaços são permitidos"
+            />
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="cpf">CPF:</label>
+            <input
+              type="text"
+              id="cpf"
+              name="cpf"
+              required
+              pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"
+              placeholder="000.000.000-00"
+              title="Formato: 000.000.000-00"
+            />
+
+            <label for="telefone">Telefone:</label>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              required
+              pattern="\(\d{2}\)\s\d{4,5}-\d{4}"
+              placeholder="(00) 00000-0000"
+              title="Formato: (00) 00000-0000"
+            />
+
+            <label for="data-nascimento">Data de Nascimento:</label>
+            <input
+              type="date"
+              id="data-nascimento"
+              name="data-nascimento"
+              required
+            />
+          </fieldset>
+
+          <fieldset>
+            <legend>Endereço</legend>
+
+            <label for="endereco">Endereço:</label>
+            <input type="text" id="endereco" name="endereco" required />
+
+            <label for="cep">CEP:</label>
+            <input
+              type="text"
+              id="cep"
+              name="cep"
+              required
+              pattern="\d{5}-\d{3}"
+              placeholder="00000-000"
+              title="Formato: 00000-000"
+            />
+
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade" required />
+
+            <label for="estado">Estado:</label>
+            <select id="estado" name="estado" required>
+              <option value="">Selecione</option>
+              <option value="AC">Acre</option>
+              <option value="AL">Alagoas</option>
+              <option value="AP">Amapá</option>
+              <option value="AM">Amazonas</option>
+              <option value="BA">Bahia</option>
+              <option value="CE">Ceará</option>
+              <option value="DF">Distrito Federal</option>
+              <option value="ES">Espírito Santo</option>
+              <option value="GO">Goiás</option>
+              <option value="MA">Maranhão</option>
+              <option value="MT">Mato Grosso</option>
+              <option value="MS">Mato Grosso do Sul</option>
+              <option value="MG">Minas Gerais</option>
+              <option value="PA">Pará</option>
+              <option value="PB">Paraíba</option>
+              <option value="PR">Paraná</option>
+              <option value="PE">Pernambuco</option>
+              <option value="PI">Piauí</option>
+              <option value="RJ">Rio de Janeiro</option>
+              <option value="RN">Rio Grande do Norte</option>
+              <option value="RS">Rio Grande do Sul</option>
+              <option value="RO">Rondônia</option>
+              <option value="RR">Roraima</option>
+              <option value="SC">Santa Catarina</option>
+              <option value="SP">São Paulo</option>
+              <option value="SE">Sergipe</option>
+              <option value="TO">Tocantins</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Interesse</legend>
+            <label for="interesse-voluntario">
+              <input
+                type="checkbox"
+                id="interesse-voluntario"
+                name="interesse"
+                value="voluntario"
+              />
+              Voluntário
+            </label>
+            <label for="interesse-doador">
+              <input
+                type="checkbox"
+                id="interesse-doador"
+                name="interesse"
+                value="doador"
+              />
+              Doador
+            </label>
+          </fieldset>
+
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2023 ONG Solidária. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
